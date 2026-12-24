@@ -17,9 +17,8 @@ should work on every 3DS and 2DS, and on the Azahar emulator.
 > **Other** ([other]). The form asks for what is needed, like your 3DS
 > model (or emulator) and the version of the game.
 
-> **Alpha version.** The icon, the banner of the HOME Menu and the button
-> symbols are provisional. This repository only has the files to play (no
-> source code).
+> **Alpha version.** The icon, the banner of the HOME Menu and
+> the button symbols are provisional.
 
 > **Homebrew.** platform-shooter is unofficial homebrew: a free game, not
 > made, licensed or endorsed by Nintendo. Nintendo 3DS is a trademark of
@@ -177,13 +176,16 @@ License) and the free software in `THIRD_PARTY_LICENSES.txt`.
 
 ## License
 
-platform-shooter © 2017-2026 jmgamer1199, licensed under
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see
-`LICENSE`): you can play it, share it and change it (packs, levels,
-translations...), as long as you give credit to jmgamer1199 and say what
-you changed, and you can't sell it or use it for commercial purposes.
+platform-shooter © 2017-2026 jmgamer1199:
 
-The third party software and the font keep their own licenses:
+- **Game artwork, levels, sounds, texts, and sample packs**:
+  **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)** (see
+  [LICENSE-ASSETS](LICENSE-ASSETS)) — you can play, share, and adapt the
+  content for non-commercial purposes as long as you give credit to
+  **jmgamer1199** and indicate your changes.
+
+The third-party libraries (`devkitARM`, `libctru`, `citro3d`, `newlib`,
+`stb`) and the Lilita One font keep their own licenses:
 `THIRD_PARTY_LICENSES.txt` and `font/LICENSE.txt` inside the game folder.
 
 ---
@@ -204,9 +206,8 @@ emulador Azahar.
 > **Other** ([other]). El formulario pide lo necesario, como tu modelo de
 > 3DS (o emulador) y la versión del juego.
 
-> **Versión alfa.** El icono, el banner del menú HOME y los símbolos de los
-> botones son provisionales. Este repositorio solo tiene los archivos para
-> jugar (no el código fuente).
+> **Versión alfa.** El icono, el banner del menú HOME y los
+> símbolos de los botones son provisionales.
 
 > **Homebrew.** platform-shooter es homebrew no oficial: un juego gratuito,
 > que no está hecho, licenciado ni respaldado por Nintendo. Nintendo 3DS es
@@ -371,12 +372,15 @@ License) y el software libre de `THIRD_PARTY_LICENSES.txt`.
 
 ### Licencia
 
-platform-shooter © 2017-2026 jmgamer1199, con licencia
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es) (ver
-`LICENSE`): puedes jugarlo, compartirlo y cambiarlo (paquetes, niveles,
-traducciones...), siempre que digas que es de jmgamer1199 y qué cambiaste,
-y no puedes venderlo ni usarlo con fines comerciales.
+platform-shooter © 2017-2026 jmgamer1199:
 
-El software de terceros y la fuente mantienen sus propias licencias:
+- **Arte, niveles, sonidos, textos y paquetes de ejemplo**:
+  **[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.es)**
+  (ver [LICENSE-ASSETS](LICENSE-ASSETS)) — puedes jugar, compartir y
+  adaptar el contenido sin fines comerciales siempre que des crédito a
+  **jmgamer1199** e indiques los cambios.
+
+Las librerías de terceros (`devkitARM`, `libctru`, `citro3d`, `newlib`,
+`stb`) y la fuente Lilita One mantienen sus propias licencias:
 `THIRD_PARTY_LICENSES.txt` y `font/LICENSE.txt` dentro de la carpeta del
 juego.
