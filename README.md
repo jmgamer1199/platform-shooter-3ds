@@ -1,5 +1,9 @@
 # platform-shooter for 3DS
 
+https://github.com/user-attachments/assets/6d48080f-a676-4674-9945-ab7fd9b8f6f9
+
+**Trailer of 0.7.0-alpha** · **Tráiler de la 0.7.0-alpha**
+
 **English** | [Español](#español)
 
 > 🗺️ **[Roadmap](ROADMAP.md)**: what's coming next · lo que viene
